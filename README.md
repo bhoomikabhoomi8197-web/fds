@@ -19,9 +19,9 @@ If you found this helpful, please **Subscribe** to [bhoomika R](https://www.yout
 
 
 ```bash
-curl -LO https://raw.githubusercontent.com/Itsabhishek7py/GoogleCloudSkillsboost/refs/heads/main/Implement%20Regional%20Internal%20Proxy%20NLB/drabhishek.sh
-sudo chmod +x drabhishek.sh
-./drabhishek.sh
+curl -LO https://raw.githubusercontent.com/bhoomikabhoomi8197-web/fds/refs/heads/main/README.sh
+sudo chmod +x README.sh
+./README.sh
 ```
 
 
